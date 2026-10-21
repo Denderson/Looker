@@ -523,6 +523,92 @@ namespace Looker.Regions
             }
             return orig(room);
         }*/
+        public static void MoreSlugcats_MoonCloak_InitiateSprites(On.MoreSlugcats.MoonCloak.orig_InitiateSprites orig, MoreSlugcats.MoonCloak self, RoomCamera.SpriteLeaser sLeaser, RoomCamera rCam)
+        {
+            if (self.room.world.game.IsStorySession && self.room.world.game.GetStorySession.characterStats.name == LookerEnums.looker)
+            {
+                sLeaser.sprites = new FSprite[1];
+                if (self.room.roomSettings.DangerType == DLCSharedEnums.RoomRainDangerType.Blizzard || self.room.roomSettings.DangerType == RoomRain.DangerType.AerieBlizzard || self.room.world.name == "WSKB" || (Region.IsSentientRotRegion(self.room.world.name) && self.room.abstractRoom.name != "WSSR_AI")) sLeaser.sprites[0] = TriangleMesh.MakeGridMesh("MoonCloakTex", self.divs - 1); //broken cloak
+                else sLeaser.sprites[0] = TriangleMesh.MakeGridMesh("Futile_White", self.divs - 1); //normal cloak
+                for (int i = 0; i < self.divs; i++)
+                {
+                    for (int j = 0; j < self.divs; j++)
+                    {
+                        (sLeaser.sprites[0] as TriangleMesh).verticeColors[j * self.divs + i] = self.Color((float)i / (float)(self.divs - 1));
+                    }
+                }
+                self.AddToContainer(sLeaser, rCam, null);
+            }
+            else orig(self, sLeaser, rCam);
+        }
+        public static Color MoreSlugcats_MoonCloak_Color(On.MoreSlugcats.MoonCloak.orig_Color orig, MoonCloak self, float f)
+        {
+            if (self.room.world.game.IsStorySession && self.room.world.game.GetStorySession.characterStats.name == LookerEnums.looker)
+            {
+                if (self.room.roomSettings.DangerType == DLCSharedEnums.RoomRainDangerType.Blizzard || self.room.roomSettings.DangerType == RoomRain.DangerType.AerieBlizzard)
+                {
+                    return Color.Lerp(Custom.HSL2RGB(Mathf.Lerp(0.08f, 0.02f, Mathf.Pow(f, 2f)), Mathf.Lerp(1f, 0.8f, f), 0.5f), Color.white, 0.3f); //CL pebbles
+                }
+                if ((Region.HasSentientRotResistance(self.room.world.name) && !Region.IsSentientRotRegion(self.room.world.name)) || self.room.abstractRoom.name == "WSSR_AI")
+                {
+                    return Custom.HSL2RGB(Mathf.Lerp(0f, 0.2f, f), Mathf.Lerp(0.5f, 1f, f), Mathf.Lerp(0.4f, 0.75f, f)); //sliver
+                }
+                if (self.room.world.name == "WSKB")
+                {
+                    return Custom.HSL2RGB(Mathf.Lerp(0.38f, 0.32f, Mathf.Pow(f, 2f)), Mathf.Lerp(0f, 0.1f, Mathf.Pow(f, 1.1f)), Mathf.Lerp(0.7f, 0.3f, Mathf.Pow(f, 6f))); //white
+                }
+                if (Region.IsSentientRotRegion(self.room.world.name))
+                {
+                    return Custom.HSL2RGB(0.73f, Mathf.Lerp(0f, 0.77f, Mathf.Pow(f, 1.1f)), Mathf.Lerp(0.01f, 0.47f, Mathf.Pow(f, 6f))); //white
+                }
+                return Custom.HSL2RGB(Mathf.Lerp(0.08f, 0.02f, Mathf.Pow(f, 2f)), Mathf.Lerp(1f, 0.8f, f), 0.5f); //pebbles
+                //return Custom.HSL2RGB(Mathf.Lerp(0.08f, 0.02f, Mathf.Pow(f, 2f)), Mathf.Lerp(0.6f, 0.4f, f), 0.4f); //other
+            }
+            else return orig(self, f);
+        }
+        public static void PlayerGraphics_Gown_InitiateSprite(On.PlayerGraphics.Gown.orig_InitiateSprite orig, PlayerGraphics.Gown self, int sprite, RoomCamera.SpriteLeaser sLeaser, RoomCamera rCam)
+        {
+            if (self.owner.player.room.world.game.IsStorySession && self.owner.player.room.world.game.GetStorySession.characterStats.name == LookerEnums.looker)
+            {
+                if (self.owner.player.room.roomSettings.DangerType == DLCSharedEnums.RoomRainDangerType.Blizzard || self.owner.player.room.roomSettings.DangerType == RoomRain.DangerType.AerieBlizzard || self.owner.player.room.world.name == "WSKB" || (Region.IsSentientRotRegion(self.owner.player.room.world.name) && self.owner.player.room.abstractRoom.name != "WSSR_AI")) sLeaser.sprites[sprite] = TriangleMesh.MakeGridMesh("MoonCloakTex", self.divs - 1); //broken cloak
+                else sLeaser.sprites[sprite] = TriangleMesh.MakeGridMesh("Futile_White", self.divs - 1); //normal cloak
+                for (int i = 0; i < self.divs; i++)
+                {
+                    for (int j = 0; j < self.divs; j++)
+                    {
+                        self.clothPoints[i, j, 0] = self.owner.player.firstChunk.pos;
+                        self.clothPoints[i, j, 1] = self.owner.player.firstChunk.pos;
+                        self.clothPoints[i, j, 2] = new Vector2(0f, 0f);
+                    }
+                }
+            }
+            else orig(self, sprite, sLeaser, rCam);
+        }
+        public static Color PlayerGraphics_Gown_Color(On.PlayerGraphics.Gown.orig_Color orig, PlayerGraphics.Gown self, float f)
+        {
+            if (self.owner.player.room.world.game.IsStorySession && self.owner.player.room.world.game.GetStorySession.characterStats.name == LookerEnums.looker)
+            {
+                if (self.owner.player.room.roomSettings.DangerType == DLCSharedEnums.RoomRainDangerType.Blizzard || self.owner.player.room.roomSettings.DangerType == RoomRain.DangerType.AerieBlizzard)
+                {
+                    return Color.Lerp(Custom.HSL2RGB(Mathf.Lerp(0.08f, 0.02f, Mathf.Pow(f, 2f)), Mathf.Lerp(1f, 0.8f, f), 0.5f), Color.white, 0.3f); //CL pebbles
+                }
+                if ((Region.HasSentientRotResistance(self.owner.player.room.world.name) && !Region.IsSentientRotRegion(self.owner.player.room.world.name)) || self.owner.player.room.abstractRoom.name == "WSSR_AI")
+                {
+                    return Custom.HSL2RGB(Mathf.Lerp(0f, 0.2f, f), Mathf.Lerp(0.5f, 1f, f), Mathf.Lerp(0.4f, 0.75f, f)); //sliver
+                }
+                if (self.owner.player.room.world.name == "WSKB")
+                {
+                    return Custom.HSL2RGB(Mathf.Lerp(0.38f, 0.32f, Mathf.Pow(f, 2f)), Mathf.Lerp(0f, 0.1f, Mathf.Pow(f, 1.1f)), Mathf.Lerp(0.7f, 0.3f, Mathf.Pow(f, 6f))); //white
+                }
+                if (Region.IsSentientRotRegion(self.owner.player.room.world.name))
+                {
+                    return Custom.HSL2RGB(0.73f, Mathf.Lerp(0f, 0.77f, Mathf.Pow(f, 1.1f)), Mathf.Lerp(0.01f, 0.47f, Mathf.Pow(f, 6f))); //rot
+                }
+                return Custom.HSL2RGB(Mathf.Lerp(0.08f, 0.02f, Mathf.Pow(f, 2f)), Mathf.Lerp(1f, 0.8f, f), 0.5f); //pebbles
+                //return Custom.HSL2RGB(Mathf.Lerp(0.08f, 0.02f, Mathf.Pow(f, 2f)), Mathf.Lerp(0.6f, 0.4f, f), 0.4f); //other
+            }
+            else return orig(self, f);
+        }
 
         public static void RainCycle_Update(On.RainCycle.orig_Update orig, RainCycle self)
         {

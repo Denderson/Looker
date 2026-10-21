@@ -424,6 +424,10 @@ namespace Looker
 
                     //On.Watcher.BoxWormGraphics.BaseColor_AbstractRoom += LMisc.BoxWormGraphics_BaseColor_AbstractRoom;
                     //On.Watcher.BoxWormGraphics.BaseColor_Room += LMisc.BoxWormGraphics_BaseColor_Room;
+                    On.MoreSlugcats.MoonCloak.InitiateSprites += LMisc.MoreSlugcats_MoonCloak_InitiateSprites;
+                    On.MoreSlugcats.MoonCloak.Color += LMisc.MoreSlugcats_MoonCloak_Color;
+                    On.PlayerGraphics.Gown.InitiateSprite += LMisc.PlayerGraphics_Gown_InitiateSprite;
+                    On.PlayerGraphics.Gown.Color += LMisc.PlayerGraphics_Gown_Color;
 
                     On.Watcher.LethalThunderStorm.GetLethalDelay += LMisc.LethalThunderStorm_GetLethalDelay;
                     On.Watcher.LightningMaker.StaticBuildup.GetBestTarget += LMisc.StaticBuildup_GetBestTarget;
@@ -434,7 +438,6 @@ namespace Looker
                     Func<Func<Inspector, Color>, Inspector, Color> to;
                     to = new Func<Func<Inspector, Color>, Inspector, Color>(LMisc.On_Inspector_get_OwneriteratorColor);
                     new Hook(method, to);
-
 
                     On.Room.Loaded += LMisc.Room_Loaded;
                     On.Lizard.ctor += LMisc.Lizard_ctor;
