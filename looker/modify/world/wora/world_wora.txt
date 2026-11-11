@@ -57,7 +57,7 @@ CREATURES
 (looker)WORA_CITY7 : 2-Green
 
 (looker)WORA_CITY8 : 3-Cicada-2, 4-Peach-3
-(looker){LookerRandom-20}WORA_CITY8 : 5-Millipede 
+(looker){lsfRandom-80}WORA_CITY8 : 5-Millipede 
 
 (looker)WORA_CITY10X : 4-Snail-2, 5-Eggbug, 6-Mimic-{22}
 

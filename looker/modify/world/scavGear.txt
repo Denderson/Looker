@@ -1,0 +1,5 @@
+[ADD](looker)WSKB = Lantern:60:any:Normal
+[ADD](looker)WSKC = CopperSpear:100:any:Elite,CopperSpear:40:any:any
+[ADD](looker)WTDA = TorchSpear:100:any:Elite,TorchSpear:25:any:any
+//[ADD](looker){LookerEgg-5}EVERYWHERE = SingularityBoomerang:5:any:TemplarDisciple				no eggs yet
+[ADD](looker)EVERYWHERE = ExplosiveBoomerang:30:any:TemplarDisciple

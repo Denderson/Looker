@@ -4,6 +4,8 @@ overseersSpawnChance: 0
 overseersMin: 0
 overseersMax: 0
 playerGuideOverseerSpawnChance: 0.0
+fireCoreColor: 417CF4
+fireEdgeColor: 417CF4
 proceduralMusicBank: wskb
 Subregion: Moonbaked Alley
 Room Setting Templates: Outsidelooker, Insidelooker

@@ -1,0 +1,58 @@
+[MERGE]
+CONDITIONAL LINKS
+//hi just copying over the watcher conditional links dont mind me
+looker : HI_B04 : GATE_SU_HI : DISCONNECTED
+looker : HI_B04 : HI_S03 : DISCONNECTED
+looker : HI_B04 : HI_A07 : DISCONNECTED
+looker : HI_B04 : HI_B12 : DISCONNECTED
+looker : GATE_SU_HI : HI_B04 : HI_B04W
+looker : HI_S03 : HI_B04 : HI_B04W
+looker : HI_A07 : HI_B04 : HI_B04W
+looker : HI_B12 : HI_B04 : HI_B04W
+looker : EXCLUSIVEROOM : HI_B04W
+looker : HIDEROOM : HI_B04
+
+{!LookerEnding2}looker : HI_A17 : HI_A23 : DISCONNECTED
+{!LookerEnding2}looker : HI_A17 : HI_A16 : DISCONNECTED
+{!LookerEnding2}looker : HI_A17 : HI_A18 : DISCONNECTED
+{!LookerEnding2}looker : HI_A16 : HI_A17 : HI_A17W
+{!LookerEnding2}looker : HI_A23 : HI_A17 : HI_A17W
+{!LookerEnding2}looker : EXCLUSIVEROOM : HI_A17W
+{!LookerEnding2}looker : HIDEROOM : HI_A17
+{!LookerEnding2}looker : HIDEROOM : HI_A18
+{!LookerEnding2}looker : HIDEROOM : HI_C05
+{!LookerEnding2}looker : HIDEROOM : HI_A06
+{!LookerEnding2}looker : HIDEROOM : HI_A24
+{!LookerEnding2}looker : HIDEROOM : HI_S04
+{!LookerEnding2}looker : HIDEROOM : HI_A19
+{!LookerEnding2}looker : HIDEROOM : GATE_HI_GW
+
+looker : HI_C15 : HI_C14 : DISCONNECTED
+looker : HI_C15 : HI_A28 : DISCONNECTED
+looker : HI_C14 : HI_C15 : HI_C15W
+looker : EXCLUSIVEROOM : HI_C15W
+looker : HIDEROOM : HI_C15
+looker : HIDEROOM : HI_A28
+looker : HIDEROOM : GATE_HI_VS
+
+//we need to exclusiveroom hydroponics to prevent offscreen creatures from travelling there
+looker : EXCLUSIVEROOM : HI_W01
+looker : EXCLUSIVEROOM : HI_W02
+looker : EXCLUSIVEROOM : HI_W03
+looker : EXCLUSIVEROOM : HI_W04
+looker : EXCLUSIVEROOM : HI_W05
+looker : EXCLUSIVEROOM : HI_W06
+looker : EXCLUSIVEROOM : HI_W07
+looker : EXCLUSIVEROOM : HI_W09
+looker : EXCLUSIVEROOM : HI_W11
+looker : EXCLUSIVEROOM : HI_W12
+looker : EXCLUSIVEROOM : HI_W13
+looker : EXCLUSIVEROOM : HI_W14
+looker : EXCLUSIVEROOM : HI_W15
+looker : EXCLUSIVEROOM : HI_W16
+looker : EXCLUSIVEROOM : HI_W17
+looker : EXCLUSIVEROOM : HI_W18
+looker : EXCLUSIVEROOM : HI_W19
+looker : EXCLUSIVEROOM : HI_WS01
+END CONDITIONAL LINKS
+[ENDMERGE]

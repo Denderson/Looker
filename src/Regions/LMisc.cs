@@ -454,6 +454,16 @@ namespace Looker.Regions
             return false;
         }
 
+        public static void HazerGraphics_ctor(On.HazerGraphics.orig_ctor orig, HazerGraphics self, PhysicalObject ow)
+        {
+            orig(self, ow);
+            if (CheckMechanics(self.owner.room, "waterways", "WVWA"))
+            {
+                self.skinColor = new HSLColor(0.75f + Mathf.Lerp(-0.03f, 0.03f, UnityEngine.Random.value), 0.6f + UnityEngine.Random.value * 0.1f, 0.7f + UnityEngine.Random.value * 0.1f);
+                self.secondColor = new HSLColor(self.skinColor.hue + Mathf.Lerp(-0.1f, 0.1f, UnityEngine.Random.value), Mathf.Lerp(self.skinColor.saturation, 1f, UnityEngine.Random.value), self.skinColor.lightness - UnityEngine.Random.value * 0.4f);
+            }
+
+        }
         public static void Player_checkInput(On.Player.orig_checkInput orig, Player self)
         {
             if (!CWTs.PlayerCWT.TryGetData(self, out var data))

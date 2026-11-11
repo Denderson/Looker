@@ -6,7 +6,8 @@ playerGuideOverseerSpawnChance: 0.0
 rippleSpiderThreshold: 20
 softLightRegion: true
 boxWormColor: 1, 0.32, 0.32
-scavTorchSpearChance: 30
+fireCoreColor: 1,0.2,0
+fireEdgeColor : 1,0.2,0
 proceduralMusicBank: rwtw2
 Subregion: Immolated Desert
 Room Setting Templates: Desertlooker, Towerlooker, Tomblooker

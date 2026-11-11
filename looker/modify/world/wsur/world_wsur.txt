@@ -1,3 +1,22 @@
+[FINDLINESTART]WSUR_A20 : 5-Daddy
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WSUR_B04 : 3-DropBug-2, 4-Green-{RotType:3}
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WSUR_B08 : 3-Red-{RotType:2}, 4-Daddy
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]LINEAGE : WSUR_A02 : 2 : NONE-0.05, Mimic-{16}-0.4, Mimic-{18}-0.4, TentaclePlant-0
+[ADDBEFORE](X-looker)
+[FINDLINESTART]LINEAGE : WSUR_A06 : 3 : Green-{RotType:2}-0.1, NONE-0.5, Pink-{RotType:3}-0.1, Red-0
+[ADDBEFORE](X-looker)
+[FINDLINESTART]LINEAGE : WSUR_A17 : 2 : Green-{RotType:2}-0.1, Pink-{RotType:3}-0.5, Blue-{RotType:3}-0.2, Red-{RotType:2}-0
+[ADDBEFORE](X-looker)
+[FINDLINESTART]LINEAGE : WSUR_A20 : 4 : Pink-{RotType:2}-0.1, NONE-0.5, Blue-{RotType:3}-0.2, Red-{RotType:2}-0
+[ADDBEFORE](X-looker)
+[FINDLINESTART]LINEAGE : WSUR_B07 : 2 : Green-{RotType:2}-0.2, NONE-0.5, Pink-{RotType:3}-0.2, Cyan-{RotType:2}-0.5, Red-{RotType:2}-0
+[ADDBEFORE](X-looker)
+[FINDLINESTART]LINEAGE : WSUR_B12 : 3 : Green-{RotType:2}-0.1, NONE-0.5, Blue-{RotType:3}-0
+[ADDBEFORE](X-looker)
+
 [MERGE]
 CONDITIONAL LINKS
 looker : WSUR_B13 : WSUR_A33 : DISCONNECTED
@@ -79,14 +98,21 @@ WSUR_S03 : DISCONNECTED : SHELTER
 END ROOMS
 
 CREATURES
-WSUR_A20 : 5-Daddy
-WSUR_B04 : 3-DropBug-2, 4-Green-{RotType:3}
-WSUR_B08 : 3-Red-{RotType:2}, 4-Daddy
-LINEAGE : WSUR_A02 : 2 : NONE-0.05, Mimic-{16}-0.4, Mimic-{18}-0.4, TentaclePlant-0
-LINEAGE : WSUR_A06 : 3 : Green-{RotType:2}-0.1, NONE-0.5, Pink-{RotType:3}-0.1, Red-0
-LINEAGE : WSUR_A17 : 2 : Green-{RotType:2}-0.1, Pink-{RotType:3}-0.5, Blue-{RotType:3}-0.2, Red-{RotType:2}-0
-LINEAGE : WSUR_A20 : 4 : Pink-{RotType:2}-0.1, NONE-0.5, Blue-{RotType:3}-0.2, Red-{RotType:2}-0
-LINEAGE : WSUR_B07 : 2 : Green-{RotType:2}-0.2, NONE-0.5, Pink-{RotType:3}-0.2, Cyan-{RotType:2}-0.5, Red-{RotType:2}-0
-LINEAGE : WSUR_B12 : 3 : Green-{RotType:2}-0.1, NONE-0.5, Blue-{RotType:3}-0
+(looker){#kiwiscreatures}OFFSCREEN : 0-MirosVulture, 0-RotVulture
+(looker){#!kiwiscreatures}OFFSCREEN : 0-MirosVulture-2
+(looker)WSUR_A02 : 2-ZoopLizard-{RotType:2}
+(looker)WSUR_A04 : 4-Cyan-{RotType:3}, 5-TentaclePlant
+(looker)WSUR_A06 : 3-Red-{RotType:3}
+(looker)WSUR_A10 : 2-TentaclePlant, 3-Red-{RotType:3}
+(looker)WSUR_A17 : 2-Red-{RotType:2}
+(looker){#kiwiscreatures}WSUR_A20 : 4-RotRedCentipede-3, 5-Daddy
+(looker){#!kiwiscreatures}WSUR_A20 : 4-RedCentipede-3, 5-Daddy
+(looker)WSUR_A30 : 2-Dropbug
+(looker)LINEAGE : WSUR_A30 : 2 : NONE-0.3, Eggbug-0
+(looker)WSUR_B01 : 6-TentaclePlant
+(looker)WSUR_B04 : 3-DropBug-2, 4-Dropbug-2
+(looker)WSUR_B07 : 2-Cyan-{RotType:2}
+(looker)WSUR_B08 : 3-Red-{RotType:2}, 4-Daddy
+(looker)WSUR_B12 : 3-Red-{RotType:3}
 END CREATURES
 [ENDMERGE]

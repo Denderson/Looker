@@ -1,9 +1,46 @@
+[FINDLINESTART]OFFSCREEN :
+[ADDBEFORE](X-looker)
+[FINDLINESTART]WGWR_D01 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WGWR_C02 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WGWR_D02 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WGWR_E01 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WGWR_C10 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WGWR_C01 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WGWR_C08 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WGWR_C07 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WGWR_B03 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WGWR_B04 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WGWR_A08 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WGWR_A04 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WGWR_A10 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WGWR_A11 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WGWR_A12 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WGWR_C10 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WGWR_Disposal :
+[ADDBEFORE_2](X-looker)
+
 [MERGE]
 CONDITIONAL LINKS
-looker : GATE_WHIR_WGWR : 1 : WGWR_S03
+{LookerEnding2}looker : GATE_WHIR_WGWR : 1 : WGWR_S03
 looker : GATE_WHIR_WGWR : 3 : WGWR_B01
 
-looker : WGWR_S03 : 1 : 
+{LookerEnding2}looker : WGWR_S03 : 1 : GATE_WHIR_WGWR
 
 looker : WGWR_C01 : WGWR_A01 : WGWR_A01_👀
 looker : WGWR_A01 : WGWR_C01 : DISCONNECTED
@@ -54,4 +91,45 @@ WGWR_D02_👀 : DISCONNECTED, DISCONNECTED, DISCONNECTED
 WGWR_B01 : DISCONNECTED, DISCONNECTED
 WGWR_B09 : DISCONNECTED, DISCONNECTED
 END ROOMS
+
+CREATURES
+(looker){#kiwiscreatures}OFFSCREEN : 0-RotBehemoth-2, 0-MirosVulture-2, 0-RotVulture
+(looker){#!kiwiscreatures}OFFSCREEN : 0-RotBehemoth-2, 0-MirosVulture-3
+
+(looker){#kiwiscreatures}WGWR_A04 : 3-RotRedCentipede
+(looker){#!kiwiscreatures}WGWR_A04 : 3-RedCentipede
+(looker){#kiwiscreatures}WGWR_A07 : 2-RotTick-{PoisonImmune}
+(looker)WGWR_A08 : 2-Snail-2, 3-Snail-3
+(looker){#kiwiscreatures}WGWR_A10 : 3-RotTick-{PoisonImmune}-2
+(looker)WGWR_A10 : 3-TentaclePlant-{TentacleImmune, PoisonImmune}
+(looker){#kiwiscreatures}WGWR_A11 : 4-RotRedCentipede-2, 5-Mimic-{12}
+(looker){#!kiwiscreatures}WGWR_A11 : 4-RedCentipede-2, 5-Mimic-{12}
+(looker)WGWR_A12 : 2-DropBug
+
+(looker){#kiwiscreatures}WGWR_B01 : 5-RotTick-{PoisonImmune}-3, 3-RotTick-{PoisonImmune}-2
+(looker){#kiwiscreatures}WGWR_B03 : 5-RotTick-{PoisonImmune}, 6-RotTick-{PoisonImmune}-4
+(looker)WGWR_B03 : 6-Daddy
+(looker)WGWR_B04 : 3-Daddy
+(looker){#kiwiscreatures}WGWR_B09 : 2-RotTick-3
+(looker)WGWR_B09 : 3-Snail-2
+
+(looker){#kiwiscreatures}WGWR_C01 : 2-RotTick-{PoisonImmune}-2, 3-RotTick-{PoisonImmune}-2
+(looker)WGWR_C01 : 2-Salamander-{PreCycle,RotType:2}, 3-TentaclePlant-{Precycle}
+(looker){#kiwiscreatures}WGWR_C02 : 5-CicadaB-3, 4-Red-{RotType:3}, 5-RotScavenger-{PreCycle,Seed:2837}
+(looker){#!kiwiscreatures}WGWR_C02 : 5-CicadaB-3, 4-Red-{RotType:3}, 5-Scavenger-{PreCycle,Seed:2837}
+(looker)WGWR_C07 : 2-DropBug
+(looker){#kiwiscreatures}WGWR_C08 : 3-RotRedCentipede, 3-RotTick-{PoisonImmune}-3, 5-Snail-4
+(looker){#!kiwiscreatures}WGWR_C08 : 3-RedCentipede, 5-Snail-4
+(looker){#kiwiscreatures}WGWR_C10 : 3-RotTick-{PoisonImmune}-2
+(looker)WGWR_C10 : 2-Red-{RotType:1}, 3-Snail-3
+
+(looker){#kiwiscreatures}WGWR_D01 : 7-RotTick-{PoisonImmune}-2
+(looker)WGWR_D01 : 5-TentaclePlant-{Precycle}, 6-Red-{RotType:2}-2, 8-Salamander-{PreCycle,RotType:3}
+(looker){#kiwiscreatures}WGWR_D02_👀 : 2-RotTick-{PoisonImmune}-3
+(looker)WGWR_D02_👀 : 3-Snail, 4-Snail-2
+(looker)WGWR_Disposal : 1-DropBug, 2-Red-{RotType:3}
+
+(looker){#kiwiscreatures}WGWR_E01 : 7-RotTick-{PoisonImmune}-3
+(looker)WGWR_E01 : 2-CicadaB, 3-CicadaB, 5-Daddy, 6-Daddy
+END CREATURES
 [ENDMERGE]

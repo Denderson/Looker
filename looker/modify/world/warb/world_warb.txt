@@ -78,6 +78,5 @@ CREATURES
 (looker)WARB_F13 : 4-Barnacle-4
 (looker)WARB_F17 : 3-Barnacle-5
 (looker)WARB_F24 : 1-Barnacle-4
-
 END CREATURES
 [ENDMERGE]

@@ -14,6 +14,9 @@ looker : SU_B09W_👀 : 3 : SU_B08
 looker : SU_B09W_👀 : 4 : SU_B10
 looker : SU_S06 : 1 : SU_B09W_👀
 
+{!LookerEnding2}looker : SU_C01 : SU_B14 : DISCONNECTED
+{!LookerEnding2}looker : SU_B14 : SU_C01 : DISCONNECTED
+
 looker : EXCLUSIVEROOM : SU_B09W_👀
 looker : HIDEROOM : SU_B09
 looker : HIDEROOM : SU_B09W

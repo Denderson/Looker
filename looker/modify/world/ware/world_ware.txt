@@ -56,7 +56,7 @@ CREATURES
 
 (looker){LookerRemix-2}WARE_I15 : 2-Blizzard
 (looker){LookerRemix-2}WARE_H15 : 2-RedCentipede
-(looker){LookerRemix-1}WARE_H16 : 2-RedCentipede, 3-RedCentipede
+(looker){LookerRemix-2}WARE_H16 : 2-RedCentipede, 3-RedCentipede
 
 
 (looker){LookerRemix<2}WARE_I15 : 2-Cyan

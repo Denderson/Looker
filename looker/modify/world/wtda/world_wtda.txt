@@ -32,7 +32,8 @@
 
 [MERGE]
 CREATURES
-(looker){LookerRemix=3}OFFSCREEN : 0-Scavenger-12, 0-Elite-5, 0-disciple-3, 0-templar-3
+(looker){LookerRemix=3,#lb-fgf-m4r-ik.modpack}OFFSCREEN : 0-FatFireFly-4
+(looker){LookerRemix=3}OFFSCREEN : 0-Scavenger-12, 0-Elite-5, 0-disciple-3, 0-templar-3, 0-DrillCrab-4
 (looker){LookerRemix=3}WTDA_A14 : 2-FlameLizard
 (looker){LookerRemix=3}WTDA_Z02 : 2-SmallCentipede, 2-RedCentipede
 (looker){LookerRemix=3}WTDA_Z05 : 3-FlameLizard-2, 4-RedCentipede
@@ -41,14 +42,15 @@ CREATURES
 
 (looker){LookerRemix<3}WTDA_Z02 : 2-SmallCentipede, 2-Centipede
 
-(looker){LookerRemix=2}OFFSCREEN : 0-Scavenger-10, 0-Elite-2, 0-disciple-2, 0-templar-2
-(looker){LookerRemix=2}WTDA_A14 : 2-Cyan
+(looker){LookerRemix=2,#lb-fgf-m4r-ik.modpack}OFFSCREEN : 0-FatFireFly-2
+(looker){LookerRemix=2}OFFSCREEN : 0-Scavenger-10, 0-Elite-2, 0-disciple-2, 0-templar-2, 0-DrillCrab-4
+(looker){LookerRemix=2}WTDA_A14 : 2-Cyan-{RotType:2,Flammability=1}
 (looker){LookerRemix=2}WTDA_Z05 : 3-Yellow-2, 4-RedCentipede
 (looker){LookerRemix=2}WTDA_Z08 : 2-Yellow, 2-FlameLizard
 (looker){LookerRemix=2}WTDA_Z13 : 4-TentaclePlant, 5-Centipede
 
 (looker){LookerRemix-2}WTDA_B02 : 3-FlameLizard
-(looker){LookerRemix-2}WTDA_B06 : 2-TentaclePlant
+(looker){LookerRemix-2}WTDA_B06 : 2-TentaclePlant-{Flammability-3}
 (looker){LookerRemix-2}WTDA_B16 : 2-FlameLizard, 3-RedCentipede, 4-SmallCentipede-2
 (looker){LookerRemix-2}WTDA_Z04 : 3-Dropbug, 4-FlameLizard-2
 (looker){LookerRemix-2}WTDA_Z10 : 2-FlameLizard-2
@@ -58,7 +60,8 @@ CREATURES
 (looker){LookerRemix<2}WTDA_B06 : 2-Mimic-{10}
 (looker){LookerRemix<2}WTDA_Z16 : 3-SmallCentipede, 3-Centipede-2
 
-(looker){LookerRemix=1}OFFSCREEN : 0-Scavenger-9, 0-disciple-2, 0-templar-1
+(looker){LookerRemix=1,#lb-fgf-m4r-ik.modpack}OFFSCREEN : 0-FatFireFly
+(looker){LookerRemix=1}OFFSCREEN : 0-Scavenger-9, 0-disciple-2, 0-templar-1, 0-DrillCrab-4
 (looker){LookerRemix=1}WTDA_B02 : 3-Cyan
 (looker){LookerRemix=1}WTDA_B16 : 2-White, 3-RedCentipede, 4-SmallCentipede-2
 (looker){LookerRemix=1}WTDA_Z04 : 3-Dropbug, 4-White, 4-FlameLizard
@@ -67,9 +70,9 @@ CREATURES
 (looker){LookerRemix=1}WTDA_Z10 : 2-Yellow-2
 (looker){LookerRemix=1}WTDA_Z13 : 4-TentaclePlant, 5-Centipede
 
-(looker){LookerRemix-1}WTDA_B07 : 3-FlameLizard
+(looker){LookerRemix-1}WTDA_B07 : 3-FlameLizard-{RotType:1,Flammability+2}
 
-(looker){LookerRemix=0}OFFSCREEN : 0-Scavenger-7, 0-disciple-1, 0-templar-1
+(looker){LookerRemix=0}OFFSCREEN : 0-Scavenger-7, 0-disciple-1, 0-templar-1, 0-DrillCrab-4
 (looker){LookerRemix=0}WTDA_B02 : 3-Blue
 (looker){LookerRemix=0}WTDA_B07 : 3-White
 (looker){LookerRemix=0}WTDA_B16 : 2-White, 3-Centipede, 4-SmallCentipede-2

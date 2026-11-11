@@ -72,7 +72,7 @@ CREATURES
 
 
 (looker){LookerRemix=2}OFFSCREEN : 0-Scavenger-4, 0-Elite-3, 0-disciple-1, 0-templar-2, 0-KingVulture, 0-Vulture-1, 0-MothGrub-6
-(looker){LookerRemix=2,LookerRandom-70}WSKD_B05 : 2-Mouse, 3-Strawberry
+(looker){LookerRemix=2,lsfRandom-30}WSKD_B05 : 2-Mouse, 3-Strawberry
 (looker){LookerElse,LookerRemix=2}WSKD_B05 : 2-Mouse, 3-Pink
 (looker){LookerRemix=2}WSKD_B34 : 2-CicadaA-3, 3-Strawberry, 4-Mimic-{14}
 
@@ -95,11 +95,11 @@ CREATURES
 (looker){LookerRemix=1}WSKD_B05 : 2-Mouse, 3-Pink
 (looker){LookerRemix=1}WSKD_B06 : 4-AirplaneLizard, 5-Eggbug
 (looker){LookerRemix=1}WSKD_B08 : 3-Mouse-2, 4-Strawberry
-(looker){LookerRemix=1,LookerRandom-80}WSKD_B31 : 3-Strawberry
+(looker){LookerRemix=1,lsfRandom-20}WSKD_B31 : 3-Strawberry
 (looker){LookerElse,LookerRemix=1}WSKD_B31 : 3-White
 (looker){LookerRemix=1}WSKD_B33 : 4-CicadaA-3, 5-Cyan, 6-BigMoth, 7-AirplaneLizard
 (looker){LookerRemix=1}WSKD_B34 : 2-CicadaA-3, 3-White, 4-Mimic-{14}
-(looker){LookerRemix=1,#lb-fgf-m4r-ik.modpack,LookerRandom-65}WSKD_B35 : 2-BigMoth, 3-HunterSeeker, 4-CicadaA-2
+(looker){LookerRemix=1,#lb-fgf-m4r-ik.modpack,lsfRandom-35}WSKD_B35 : 2-BigMoth, 3-HunterSeeker, 4-CicadaA-2
 (looker){LookerElse,LookerRemix=1,#lb-fgf-m4r-ik.modpack}WSKD_B35 : 2-BigMoth, 3-White, 4-CicadaA-2
 (looker){LookerRemix=1,#!lb-fgf-m4r-ik.modpack}WSKD_B35 : 2-BigMoth, 3-White, 4-CicadaA-2
 

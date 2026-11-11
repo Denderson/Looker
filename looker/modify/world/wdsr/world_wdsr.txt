@@ -1,3 +1,22 @@
+[FINDLINESTART]WDSR_B04 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WDSR_C04 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WDSR_A07 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WDSR_B01 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WDSR_B07 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WDSR_A14 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WDSR_A16 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]WDSR_A25 :
+[ADDBEFORE_2](X-looker)
+[FINDLINESTART]LINEAGE : WDSR_A16 :
+[ADDBEFORE](X-looker)
+
 [MERGE]
 CONDITIONAL LINKS 
 looker : WDSR_A19 : WDSR_B03 : WDSR_A09
@@ -90,4 +109,27 @@ WDSR_S02l : DISCONNECTED : SHELTER
 GATE_WSUR_WDSR : DISCONNECTED, DISCONNECTED : GATE
 GATE_WDSR_WGWR : DISCONNECTED, DISCONNECTED, DISCONNECTED : GATE
 END ROOMS
+
+CREATURES
+(looker){#kiwiscreatures}WDSR_A02 : 3-RotRedCentipede-2, 4-RotRedCentipede-2
+(looker){#!kiwiscreatures}WDSR_A02 : 3-RedCentipede-2, 4-RedCentipede-2
+(looker)WDSR_A06 : 3-Red-{RotType:2}
+(looker){#kiwiscreatures}WDSR_A07 : 3-RotTick-2
+(looker)WDSR_A07 : 2-Eel-{RotType:3}
+(looker)WDSR_A09 : 2-Red-{RotType:3}, 2-DropBug-2
+(looker){#kiwiscreatures}WDSR_A14 : 3-RotTick-3
+(looker)WDSR_A14 : 2-Eel-{RotType:3}
+(looker){#kiwiscreatures}WDSR_A16 : 3-RotTick-3
+(looker)WDSR_A16 : 2-Red-{RotType:2}, 3-Snail-2, 3-DropBug
+(looker)WDSR_A22 : 3-Red-{RotType:2}, 4-Salamander-{PreCycle,RotType:2}
+(looker){#kiwiscreatures}WDSR_A25 : 4-RotTick
+(looker)WDSR_A25 : 3-Snail-2, 5-Snail-2
+(looker){#kiwiscreatures}WDSR_B01 : 3-RotTick-3
+(looker)WDSR_B01 : 4-Eel-{RotType:2}, 5-Snail-3
+(looker)WDSR_B04 : 2-Salamander-{RotType:2}
+(looker)WDSR_B07 : 3-DropBug-3, 4-Red-{RotType:2}-2, 5-Snail, 6-Snail
+(looker){#kiwiscreatures}WDSR_C01 : 6-RotTick-3, 7-RotTick-2
+(looker)WDSR_C01 : 6-Eel-{PreCycle,RotType:3}
+(looker)WDSR_C04_👀 : 2-TentaclePlant
+END CREATURES
 [ENDMERGE]

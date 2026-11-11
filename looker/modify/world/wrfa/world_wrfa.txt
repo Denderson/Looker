@@ -103,7 +103,7 @@ CREATURES
 (looker){LookerRemix=1}WRFA_A21 : 1-Barnacle-2
 (looker){LookerRemix=1,#lb-fgf-m4r-ik.modpack}WRFA_C02 : 4-polliwog-5, 5-Barnacle-4, 7-SeaLeech-4, 6-SeaLeech-2, 8-SeaLeech-2
 (looker){LookerRemix=1,#!lb-fgf-m4r-ik.modpack}WRFA_C02 : 4-Peach-5, 5-Barnacle-4, 7-SeaLeech-4, 6-SeaLeech-2, 8-SeaLeech-2
-(looker){LookerRemix=1,#lb-fgf-m4r-ik.modpack,LookerRandom-25}WRFA_C04 : 3-MoleSalamander, 4-TentaclePlant
+(looker){LookerRemix=1,#lb-fgf-m4r-ik.modpack,lsfRandom-25}WRFA_C04 : 3-MoleSalamander, 4-TentaclePlant
 (looker){LookerElse,LookerRemix=1,#lb-fgf-m4r-ik.modpack}WRFA_C04 : 3-polliwog-2, 4-TentaclePlant
 (looker){LookerRemix=1,#!lb-fgf-m4r-ik.modpack}WRFA_C04 : 3-Salamander, 4-TentaclePlant
 (looker){LookerRemix=1}WRFA_E02 : 3-Salamander, 5-Eel

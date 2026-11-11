@@ -415,6 +415,8 @@ namespace Looker
                     On.Player.AddFood += LMisc.Player_AddFood;
                     On.Player.checkInput += LMisc.Player_checkInput;
 
+                    On.HazerGraphics.ctor += LMisc.HazerGraphics_ctor;
+
                     On.Watcher.Frog.Attach += LMisc.Frog_Attach;
 
                     On.Watcher.Angler.Update += LMisc.Angler_Update;
@@ -537,7 +539,7 @@ namespace Looker
                     new Hook(typeof(Player).GetProperty(nameof(Player.maxRippleLevel)).GetGetMethod(), typeof(LPlayer_Flower).GetMethod(nameof(LPlayer_Flower.PlayerMaxRippleLevel)));
 
                     new Hook(typeof(SaveState).GetProperty(nameof(SaveState.CanSeeVoidSpawn)).GetGetMethod(), typeof(LPlayer_Flower).GetMethod(nameof(LPlayer_Flower.CanSee_VoidSpawn)));
-                    new Hook(typeof(VoidSpawnEgg).GetProperty(nameof(VoidSpawnEgg.RippleEggHidden)).GetGetMethod(), typeof(Plugin).GetMethod(nameof(LPlayer_Flower.RippleEggHidden)));
+                    new Hook(typeof(VoidSpawnEgg).GetProperty(nameof(VoidSpawnEgg.RippleEggHidden)).GetGetMethod(), typeof(LPlayer_Flower).GetMethod(nameof(LPlayer_Flower.RippleEggHidden)));
 
                     new Hook(typeof(Player).GetProperty(nameof(Player.VisibilityBonus)).GetGetMethod(), typeof(LPlayer_Flower).GetMethod(nameof(LPlayer_Flower.Visibility_Bonus)));
                     //new Hook(typeof(Player).GetProperty(nameof(Player.gravity)).GetGetMethod(), typeof(Plugin).GetMethod(nameof(Plugin.OverrideGravity)));

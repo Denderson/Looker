@@ -46,7 +46,7 @@
 [ADDBEFORE_2](X-looker)
 [MERGE]
 CREATURES
-(looker){LookerRemix=3}OFFSCREEN : 0-Elite-7, 0-templar-3, 0-disciple
+(looker){LookerRemix=3}OFFSCREEN : 0-Scavenger-7, 0-Elite-7, 0-templar-3, 0-disciple
 (looker){LookerRemix=3}WSKC_A02 : 3-Dropbug
 (looker){LookerRemix=3,#bebra.gregtech_lizard}WSKC_A04 : 3-GregTechLizard, 4-GregTechLizard, 5-Mimic-{9}
 (looker){LookerRemix=3,#!bebra.gregtech_lizard}WSKC_A04 : 3-Red, 4-Red, 5-Mimic-{9}
@@ -75,7 +75,7 @@ CREATURES
 (looker){LookerRemix<3}WSKC_A30 : 2-Eggbug
 
 
-(looker){LookerRemix=2}OFFSCREEN : 0-Scavenger-4, 0-Elite-3, 0-templar-2
+(looker){LookerRemix=2}OFFSCREEN : 0-Scavenger-7, 0-Elite-4, 0-templar-2
 (looker){LookerRemix=2,#bebra.gregtech_lizard}WSKC_A04 : 3-GregTechLizard, 4-Red, 5-Mimic-{9}
 (looker){LookerRemix=2,#!bebra.gregtech_lizard}WSKC_A04 : 3-Pink, 4-Red, 5-Mimic-{9}
 (looker){LookerRemix=2,#sequoia.luminouscode}WSKC_A06 : 3-CicadaB-3, 3-Teuthicada, 4-Red, 5-Cyan
@@ -115,7 +115,7 @@ CREATURES
 (looker){LookerRemix<2}WSKC_A03 : 2-Blue
 
 
-(looker){LookerRemix=1}OFFSCREEN : 0-Scavenger-6, 0-Elite, 0-templar-1
+(looker){LookerRemix=1}OFFSCREEN : 0-Scavenger-7, 0-Elite-2, 0-templar-1
 (looker){LookerRemix=1,#bebra.gregtech_lizard}WSKC_A04 : 3-GregTechLizard, 4-Red, 5-Mimic-{9}
 (looker){LookerRemix=1,#!bebra.gregtech_lizard}WSKC_A04 : 3-Pink, 4-Red, 5-Mimic-{9}
 (looker){LookerRemix=1,#sequoia.luminouscode}WSKC_A06 : 3-CicadaB-5, 3-Teuthicada, 4-Cyan, 5-White
@@ -134,7 +134,7 @@ CREATURES
 (looker){LookerRemix=1,#lb-fgf-m4r-ik.modpack}WSKC_A16 : 2-Snail-3, 3-Snail-2, 4-WaterSpitter
 (looker){LookerRemix=1,#!lb-fgf-m4r-ik.modpack}WSKC_A16 : 2-Snail-3, 3-Snail-2, 4-Salamander
 (looker){LookerRemix=1,#lb-fgf-m4r-ik.modpack}WSKC_A20 : 2-HunterSeeker, 4-Eggbug
-(looker){LookerRemix=1,#!lb-fgf-m4r-ik.modpack,LookerRandom-60}WSKC_A20 : 2-White, 4-Eggbug
+(looker){LookerRemix=1,#!lb-fgf-m4r-ik.modpack,lsfRandom-40}WSKC_A20 : 2-White, 4-Eggbug
 (looker){LookerElse,LookerRemix=1,#!lb-fgf-m4r-ik.modpack}WSKC_A20 : 2-Cyan, 4-Eggbug
 (looker){LookerRemix=1,#lb-fgf-m4r-ik.modpack,#bebra.gregtech_lizard}WSKC_A23 : 2-HunterSeeker, 3-CicadaB-2, 4-Blue, 5-CicadaB-3, 6-GregTechLizard
 (looker){LookerRemix=1,#lb-fgf-m4r-ik.modpack,#!bebra.gregtech_lizard}WSKC_A23 : 2-HunterSeeker, 3-CicadaB-2, 4-Blue, 5-CicadaB-3, 6-Pink
@@ -165,6 +165,8 @@ CREATURES
 
 (looker)WSKC_A09 : 3-Snail-5
 (looker)WSKC_A18 : 3-Mimic-{9}, 4-Snail-2
+
+(Before-Yellow)WSKC_A09 : 3-Hazer-{Lavasafe}
 
 END CREATURES
 [ENDMERGE]

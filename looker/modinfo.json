@@ -7,6 +7,6 @@
 	"description": "Watcher's version of inv, with unique gimmicks and changed spawns in all of the regions included in this new DLC",
 	"requirements": ["slime-cubed.slugbase", "watcher", "lsfUtils", "regionkit", "crs", "fisobs"],
 	"requirements_names": ["SlugBase", "The Watcher", "RegionKit", "lsfUtils", "Custom Regions Support", "Fisobs"],
-	"priorities": ["dressmyslugcat", "nonescreatures", "lb-fgf-m4r-ik.modpack", "sequoia.luminouscode", "bebra.gregtech_lizard"],
+	"priorities": ["lb-fgf-m4r-ik.modpack", "alduris.entities", "kiwiscreatures", "nonescreatures", "sequoia.luminouscode", "bebra.gregtech_lizard", "Outspector"],
 	"checksum_override_version": false
 }
