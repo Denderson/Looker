@@ -217,7 +217,18 @@ namespace Looker.Regions
                 self.spawnDataEvil = 0.3f * OptionsMenu.spawnFileDifficulty.Value;
             }
         }
-
+        public static float LikeOfPlayer(On.CreatureCommunities.orig_LikeOfPlayer orig, CreatureCommunities self, CreatureCommunities.CommunityID commID, int region, int playerNumber)
+        {
+            if (self.session is StoryGameSession)
+            {
+                playerNumber = 0;
+                if (commID == WatcherEnums.CommunityID.BoxWorms && (self.session as StoryGameSession).saveStateNumber == LookerEnums.looker)
+                {
+                    return -1f;
+                }
+            }
+            return orig(self, commID, region, playerNumber);
+        }
         public static void BrokenAntiGravity_Update(On.AntiGravity.BrokenAntiGravity.orig_Update orig, AntiGravity.BrokenAntiGravity self)
         {
             orig(self);

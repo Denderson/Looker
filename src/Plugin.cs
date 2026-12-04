@@ -351,7 +351,6 @@ namespace Looker
                     On.PlayerGraphics.DrawSprites += LPlayer_Flower.PlayerGraphics_DrawSprites;
                     On.PlayerGraphics.Update += LPlayer_Flower.PlayerGraphics_Update;
                     On.PlayerGraphics.DefaultFaceSprite_float_int += LPlayer_Flower.PlayerGraphics_DefaultFaceSprite_float_int;
-                    On.PlayerGraphics.InitCachedSpriteNames += LPlayer_Flower.PlayerGraphics_InitCachedSpriteNames;
 
                     On.JollyCoop.JollyMenu.JollyPlayerSelector.GetPupButtonOffName += LPlayer_Flower.JollyPlayerSelector_GetPupButtonOffName;
                     On.JollyCoop.JollyMenu.SymbolButtonToggle.LoadIcon += LPlayer_Flower.SymbolButtonToggle_LoadIcon;
@@ -410,6 +409,7 @@ namespace Looker
                 // misc mechanics
 
                 {
+                    On.CreatureCommunities.LikeOfPlayer += LMisc.LikeOfPlayer;
                     On.RainCycle.Update += LMisc.RainCycle_Update;
 
                     On.Player.AddFood += LMisc.Player_AddFood;
@@ -569,24 +569,6 @@ namespace Looker
             }
         }
 
-        public void Update()
-        {
-            if (Input.anyKeyDown && Input.GetKey(KeyCode.Y))
-            {
-                Log.LogInfo("Pressed");
-                if (RWCustom.Custom.rainWorld?.processManager != null)
-                {
-                    ProcessManager pm = RWCustom.Custom.rainWorld.processManager;
-                    if (pm.musicPlayer != null)
-                    {
-                        pm.musicPlayer.FadeOutAllSongs(60f);
-                    }
-                    Log.LogInfo("Sliding the show");
-                    pm.nextSlideshow = LookerEnums.looker_slideshowWeaver;
-                    pm.RequestMainProcessSwitch(ProcessManager.ProcessID.SlideShow);
-                }
-            }
-        }
 
         private void SlideShow_ctor(ILContext il)
         {
